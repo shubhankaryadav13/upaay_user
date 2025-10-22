@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="oval">
+
+    <!-- Background color -->
+    <solid android:color="#EDEDF6"/>
+
+    <!-- Border color & thickness -->
+    <stroke
+        android:width="0.5dp"
+        android:color="#0000FF"/>
+    <!-- Rounded corners -->
+    <corners android:radius="5dp"/>
+</shape>

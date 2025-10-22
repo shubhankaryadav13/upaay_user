@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="dark_orange">#FF8F00</color>
+    <color name="light_orange">#FBD745</color>
+    <color name="red">#FF0000</color>
+    <color name="coffee_brown">#402715</color>
+    <color name="walnut_brown">#3D2615</color>
+    <color name="burnt_sienna_brown">#833B0D</color>
+    <color name="_sienna_brown">#833B0D</color>
+    <color name="yellow_gold">#EFB626</color>
+    <color name="green">#006400</color>
+    <color name="medium_dark">#979797</color>
+    <color name="very_light_pink">#FFB6C1</color>
+    <color name="light_pink">#FFC0CB</color>
+    <color name="rose_pink">#FADADD</color>
+    <color name="pastel_pink">#FFD1DC</color>
+    <color name="deep_rose_red">#BF5757</color>
+    <color name="bright_purple">#B200D5</color>
+
+
+    <color name="jet_black">#343434</color>
+    <color name="charcoal">#36454F</color>
+    <color name="onyx">#353839</color>
+    <color name="raisin_black">#242124</color>
+    <color name="ebony">#555D50</color>
+    <color name="outer_space">#414A4C</color>
+    <color name="smoky_black">#100C08</color>
+    <color name="dark_gunmetal">#1F262A</color>
+
+    <!-- Transparent Black / Overlay -->
+    <color name="black_10">#1A000000</color> <!-- 10% opacity -->
+    <color name="black_20">#33000000</color> <!-- 20% opacity -->
+    <color name="black_30">#4D000000</color> <!-- 30% opacity -->
+    <color name="black_50">#80000000</color> <!-- 50% opacity -->
+    <color name="black_70">#B3000000</color> <!-- 70% opacity -->
+    <color name="black_90">#E6000000</color> <!-- 90% opacity -->
+
+    <color name="dark_yellow">#FFB300</color>
+    <color name="goldenrod">#DAA520</color>
+    <color name="mustard">#FFBF00</color>
+    <color name="amber">#FFC107</color>
+
+
+    <color name="slider_green">#8EF5D2</color>
+
+
+</resources>

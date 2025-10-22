@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Galaxy Background Image (20% visible) -->
+    <item>
+        <bitmap
+            android:gravity="center"
+            android:alpha="0.2"/>
+    </item>
+
+    <!-- Gradient Overlay (soft fade on top) -->
+    <item>
+        <shape android:shape="rectangle">
+            <corners android:radius="20dp"/>
+            <gradient
+                android:startColor="#80000000"
+            android:endColor="#00000000"
+            android:angle="270" />
+        </shape>
+    </item>
+
+</layer-list>
